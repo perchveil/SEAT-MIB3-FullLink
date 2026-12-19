@@ -7,7 +7,7 @@ Free community documentation for SEAT Leon KL vehicles equipped with LG MIB3 inf
 The purpose of this project is to document Full Link activation experiences, Apple CarPlay and Android Auto compatibility, software versions and known limitations.
 
 Tested Vehicle
-
+USE WITH SOFTWARE TRAIN THAT BEGINS WITH MOI3_xxx…..
 * Model: SEAT Leon KL FR
 * Year: 2021
 * Engine: 1.5 TSI 150 HP
